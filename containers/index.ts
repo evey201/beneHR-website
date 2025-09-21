@@ -1,0 +1,6 @@
+export * from './Hero'
+export * from './Features'
+export * from './WhyBeneHr'
+export * from './Sales'
+export * from './FAQ'
+export * from './Reasons'
